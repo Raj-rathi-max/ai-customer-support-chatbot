@@ -1,0 +1,575 @@
+[
+  {
+    "id": "HD-01",
+    "category": "Orders",
+    "title": "Track an order",
+    "aliases": [
+      "track my order",
+      "where is my order",
+      "order status",
+      "follow my parcel"
+    ],
+    "sample": "Where can I see my order status?",
+    "answer": "Open Orders in your demo account and choose Track shipment once dispatched. A tracking link is available in the shipping confirmation. This demo has no access to real orders.",
+    "next_step": "If the link has not arrived, wait for dispatch or contact support with a non-sensitive order reference."
+  },
+  {
+    "id": "HD-02",
+    "category": "Orders",
+    "title": "Change shipping address",
+    "aliases": [
+      "change shipping address",
+      "edit delivery address",
+      "wrong shipping address",
+      "update address order"
+    ],
+    "sample": "I entered the wrong delivery address.",
+    "answer": "You can request an address change before the order is packed. Open Orders, select the order and choose Request change. Once packed, the courier may need to help.",
+    "next_step": "Do not paste your full address here; share it through the secure account form."
+  },
+  {
+    "id": "HD-03",
+    "category": "Orders",
+    "title": "Cancel an order",
+    "aliases": [
+      "cancel order",
+      "stop my order",
+      "order cancellation",
+      "cancel purchase"
+    ],
+    "sample": "Can I cancel my purchase before it ships?",
+    "answer": "Orders can be cancelled while the status is Processing. Select Cancel order in Orders. Once packing starts, use the return process after delivery instead.",
+    "next_step": "Check the order status before requesting cancellation."
+  },
+  {
+    "id": "HD-04",
+    "category": "Orders",
+    "title": "Modify items",
+    "aliases": [
+      "add item to order",
+      "change order item",
+      "edit quantity",
+      "remove item order"
+    ],
+    "sample": "Can I change the quantity in my order?",
+    "answer": "Submitted orders cannot be edited directly. If still Processing, cancel and place a corrected order; otherwise arrange a return after delivery.",
+    "next_step": "Check whether cancellation is available before placing a replacement order."
+  },
+  {
+    "id": "HD-05",
+    "category": "Orders",
+    "title": "Order confirmation missing",
+    "aliases": [
+      "no confirmation email",
+      "order confirmation missing",
+      "did order go through",
+      "confirmation not received"
+    ],
+    "sample": "I never got a confirmation email.",
+    "answer": "Check your spam folder and Orders. If the order appears there, it was received; email delivery may be delayed. If there is no order, check payment status before ordering again.",
+    "next_step": "Use the verified account email to request a confirmation resend."
+  },
+  {
+    "id": "HD-06",
+    "category": "Orders",
+    "title": "Wrong item received",
+    "aliases": [
+      "wrong item received",
+      "incorrect product",
+      "different item delivered",
+      "wrong size shipped",
+      "different product sent",
+      "wrong product delivered"
+    ],
+    "sample": "You sent me a different product.",
+    "answer": "Open the delivered order and select Report an issue > Wrong item within 7 calendar days. A support specialist can arrange a replacement or return.",
+    "next_step": "Keep the packaging and take a photo of the item; do not send personal information in chat."
+  },
+  {
+    "id": "HD-07",
+    "category": "Orders",
+    "title": "Missing item from package",
+    "aliases": [
+      "missing item in package",
+      "incomplete order",
+      "item not in box",
+      "partial order delivered",
+      "missing product in parcel",
+      "missing product in box"
+    ],
+    "sample": "One product was missing from my parcel.",
+    "answer": "Some orders ship separately. Check each item's shipment status. If every item shows Delivered, report a missing item within 7 calendar days.",
+    "next_step": "Keep the packaging until support reviews the report."
+  },
+  {
+    "id": "HD-08",
+    "category": "Orders",
+    "title": "Preorder release dates",
+    "aliases": [
+      "preorder release",
+      "pre order status",
+      "when preorder ships",
+      "preorder date"
+    ],
+    "sample": "When will my preorder ship?",
+    "answer": "Preorders ship on or after the release date shown on the product page. Dates are estimates and can change. The dispatch email contains tracking.",
+    "next_step": "Check the product listing or shipping confirmation for the latest estimate."
+  },
+  {
+    "id": "HD-09",
+    "category": "Delivery",
+    "title": "Standard delivery",
+    "aliases": [
+      "standard delivery time",
+      "delivery days",
+      "shipping time",
+      "how long shipping",
+      "standard shipping days",
+      "standard shipping duration"
+    ],
+    "sample": "How many days does standard shipping take?",
+    "answer": "Standard delivery normally takes 3–5 business days after dispatch in the demo's supported regions. Processing is separate, usually 1–2 business days.",
+    "next_step": "Delivery estimates are shown before checkout; public holidays may extend them."
+  },
+  {
+    "id": "HD-10",
+    "category": "Delivery",
+    "title": "Express shipping",
+    "aliases": [
+      "express delivery",
+      "fast shipping",
+      "next day delivery",
+      "expedited shipping"
+    ],
+    "sample": "Do you offer expedited shipping?",
+    "answer": "Express delivery is available for eligible stock and postcodes and normally takes 1–2 business days after dispatch. The exact fee appears at checkout.",
+    "next_step": "Choose Express at checkout if offered for your address."
+  },
+  {
+    "id": "HD-11",
+    "category": "Delivery",
+    "title": "Delivery fees",
+    "aliases": [
+      "shipping cost",
+      "delivery fee",
+      "shipping charge",
+      "free delivery threshold"
+    ],
+    "sample": "What is the shipping charge?",
+    "answer": "Standard shipping is a flat $5 for demo orders below $50 and free for orders of $50 or more, before tax. Express fees are calculated at checkout.",
+    "next_step": "Check the order summary for the shipping charge before confirming."
+  },
+  {
+    "id": "HD-12",
+    "category": "Delivery",
+    "title": "Parcel marked delivered",
+    "aliases": [
+      "marked delivered not received",
+      "delivered but not here",
+      "parcel says delivered",
+      "lost delivered parcel"
+    ],
+    "sample": "Tracking says delivered but the parcel is not here.",
+    "answer": "Check safe places, reception and household members. If the parcel is still missing after 24 hours, open a delivery investigation from Orders.",
+    "next_step": "Do not disclose a home address or phone number in this public demo."
+  },
+  {
+    "id": "HD-13",
+    "category": "Delivery",
+    "title": "Delayed parcel",
+    "aliases": [
+      "late delivery",
+      "shipping delay",
+      "parcel delayed",
+      "package late"
+    ],
+    "sample": "My package is late.",
+    "answer": "Compare tracking with the estimated delivery window. Allow one additional business day for courier scans, then request a delivery investigation if there is still no update.",
+    "next_step": "Support can review a real order only through the secure account channel."
+  },
+  {
+    "id": "HD-14",
+    "category": "Delivery",
+    "title": "International shipping",
+    "aliases": [
+      "international shipping",
+      "ship abroad",
+      "overseas delivery",
+      "customs duty",
+      "order internationally",
+      "international order"
+    ],
+    "sample": "Can I order from abroad?",
+    "answer": "International delivery is not offered in this fictional store. Checkout only accepts supported domestic postcodes.",
+    "next_step": "Use a supported domestic delivery address; do not attempt to bypass checkout restrictions."
+  },
+  {
+    "id": "HD-15",
+    "category": "Delivery",
+    "title": "Pickup location",
+    "aliases": [
+      "pickup point",
+      "collect parcel",
+      "store pickup",
+      "collection point"
+    ],
+    "sample": "Can I collect from a pickup location?",
+    "answer": "Pickup is available only when shown at checkout for the selected item and postcode. Wait for the ready-for-collection notice before travelling.",
+    "next_step": "Bring the notification and follow the collection location's identity-check instructions."
+  },
+  {
+    "id": "HD-16",
+    "category": "Delivery",
+    "title": "Damaged parcel",
+    "aliases": [
+      "damaged parcel",
+      "package arrived broken",
+      "item damaged in transit",
+      "broken package"
+    ],
+    "sample": "My package arrived damaged.",
+    "answer": "Report damage within 7 calendar days through the delivered order. Keep the packaging and photos of visible damage. A specialist will review replacement or return options.",
+    "next_step": "Do not use damaged electrical products."
+  },
+  {
+    "id": "HD-17",
+    "category": "Returns",
+    "title": "Return eligibility",
+    "aliases": [
+      "return policy",
+      "return window",
+      "eligible return",
+      "how many days return",
+      "return item deadline",
+      "return duration item",
+      "return time limit"
+    ],
+    "sample": "How long do I have to return an item?",
+    "answer": "Eligible unused items can be returned within 30 calendar days of delivery, with original packaging. Final-sale and personalised goods are excluded unless defective.",
+    "next_step": "Open the delivered order to confirm eligibility before beginning a return."
+  },
+  {
+    "id": "HD-18",
+    "category": "Returns",
+    "title": "Start a return",
+    "aliases": [
+      "start return",
+      "return my item",
+      "send item back",
+      "return request"
+    ],
+    "sample": "How do I send an item back?",
+    "answer": "Open Orders, choose the delivered item, then Start return. Select a reason and follow the instructions shown for eligible items.",
+    "next_step": "Keep the return receipt and tracking reference until the return is processed."
+  },
+  {
+    "id": "HD-19",
+    "category": "Returns",
+    "title": "Return shipping label",
+    "aliases": [
+      "return label",
+      "print return label",
+      "prepaid label",
+      "return postage"
+    ],
+    "sample": "Where do I find the return shipping label?",
+    "answer": "Once a return request is accepted, the return instructions include a printable label or a drop-off QR code where offered.",
+    "next_step": "If the label is unavailable, reopen the request or contact support; do not reuse an old label."
+  },
+  {
+    "id": "HD-20",
+    "category": "Returns",
+    "title": "Refund timeline",
+    "aliases": [
+      "refund timeline",
+      "refund time",
+      "money back days",
+      "when refund arrives"
+    ],
+    "sample": "How long until my refund arrives?",
+    "answer": "After an accepted return is inspected, refunds are initiated within 5 business days. Your payment provider may take another 3–10 business days to post the credit.",
+    "next_step": "Check the return status and your original payment method first."
+  },
+  {
+    "id": "HD-21",
+    "category": "Returns",
+    "title": "Refund method",
+    "aliases": [
+      "refund method",
+      "where refund goes",
+      "original payment refund",
+      "refund to another card"
+    ],
+    "sample": "Can I get my refund on a different card?",
+    "answer": "Refunds go to the original payment method. If that method is unavailable, contact the secure support channel; alternative routing requires verification.",
+    "next_step": "Never enter full card numbers or banking credentials into this chatbot."
+  },
+  {
+    "id": "HD-22",
+    "category": "Returns",
+    "title": "Exchange item",
+    "aliases": [
+      "exchange item",
+      "exchange size",
+      "swap product",
+      "replacement size",
+      "swap item size",
+      "another size exchange"
+    ],
+    "sample": "Can I swap an item for another size?",
+    "answer": "Eligible items can be exchanged for an available size or colour within 30 calendar days of delivery. If no replacement stock is available, request a return instead.",
+    "next_step": "Start the exchange from Orders and confirm the replacement stock."
+  },
+  {
+    "id": "HD-23",
+    "category": "Returns",
+    "title": "Return status",
+    "aliases": [
+      "return tracking",
+      "return status",
+      "return received",
+      "track my return"
+    ],
+    "sample": "Has my return been received?",
+    "answer": "Open Returns in your account and check the progress: Requested, In transit, Received, Inspected or Refunded. The chatbot cannot look up an actual return.",
+    "next_step": "If tracking shows received but no update after 5 business days, contact support."
+  },
+  {
+    "id": "HD-24",
+    "category": "Returns",
+    "title": "Defective item warranty",
+    "aliases": [
+      "warranty claim",
+      "faulty product",
+      "defective after use",
+      "product warranty"
+    ],
+    "sample": "How do I make a warranty claim for a faulty product?",
+    "answer": "Demo products have a 12-month limited warranty for manufacturing defects. Submit a warranty request with proof of purchase and a description of the fault.",
+    "next_step": "Do not attempt unsafe repairs; support will review whether coverage applies."
+  },
+  {
+    "id": "HD-25",
+    "category": "Payments",
+    "title": "Accepted payment methods",
+    "aliases": [
+      "payment methods",
+      "accepted cards",
+      "pay with wallet",
+      "ways to pay"
+    ],
+    "sample": "Which payment methods are accepted?",
+    "answer": "Demo checkout accepts major credit/debit cards and the displayed digital wallets. Payment options depend on the supported region.",
+    "next_step": "Use only the secure checkout page to enter payment details."
+  },
+  {
+    "id": "HD-26",
+    "category": "Payments",
+    "title": "Payment declined",
+    "aliases": [
+      "card declined",
+      "payment failed",
+      "transaction declined",
+      "checkout payment error"
+    ],
+    "sample": "My card was declined at checkout.",
+    "answer": "Check the payment method, available balance and billing details in secure checkout. Try another accepted method or contact your payment provider if the decline persists.",
+    "next_step": "Avoid repeated attempts and never share card numbers, CVV or OTP."
+  },
+  {
+    "id": "HD-27",
+    "category": "Payments",
+    "title": "Duplicate charge",
+    "aliases": [
+      "charged twice",
+      "duplicate payment",
+      "double charge",
+      "two identical charges"
+    ],
+    "sample": "I think I was charged twice.",
+    "answer": "A pending authorisation can appear alongside a settled charge. Check your statement and allow up to 3 business days for pending authorisations to clear. If two charges settle, contact support.",
+    "next_step": "Share only a non-sensitive transaction reference through the verified support channel."
+  },
+  {
+    "id": "HD-28",
+    "category": "Payments",
+    "title": "Invoice and receipts",
+    "aliases": [
+      "download invoice",
+      "payment receipt",
+      "tax invoice",
+      "receipt copy"
+    ],
+    "sample": "How do I download my invoice?",
+    "answer": "Open the order in Orders and choose Download invoice after the order is confirmed. The receipt shows the item total, applicable taxes and payment status.",
+    "next_step": "Contact secure support if a receipt is unavailable."
+  },
+  {
+    "id": "HD-29",
+    "category": "Payments",
+    "title": "Promo code issue",
+    "aliases": [
+      "discount code",
+      "promo code invalid",
+      "coupon not working",
+      "voucher rejected"
+    ],
+    "sample": "Why is my coupon not working?",
+    "answer": "Check the coupon's expiry, minimum spend, eligible products and whether it can be combined with other offers. Codes can be applied in the cart before payment.",
+    "next_step": "Remove incompatible promotions or try the code on eligible items."
+  },
+  {
+    "id": "HD-30",
+    "category": "Payments",
+    "title": "Gift card balance",
+    "aliases": [
+      "gift card balance",
+      "gift card value",
+      "check gift card",
+      "redeem gift credit"
+    ],
+    "sample": "How do I check the value left on my gift card?",
+    "answer": "Use the Gift Cards section of the secure account to check remaining balance and redemption history. Gift card codes should be treated like cash.",
+    "next_step": "Do not paste a gift card code in this demo."
+  },
+  {
+    "id": "HD-31",
+    "category": "Payments",
+    "title": "Payment pending",
+    "aliases": [
+      "pending payment",
+      "payment processing",
+      "payment stuck",
+      "authorisation hold"
+    ],
+    "sample": "My payment is stuck processing.",
+    "answer": "Wait for the payment status to settle before placing another order. If it remains Pending after 24 hours, contact your payment provider or secure support.",
+    "next_step": "Do not make duplicate payments to force completion."
+  },
+  {
+    "id": "HD-32",
+    "category": "Payments",
+    "title": "Price adjustment",
+    "aliases": [
+      "price drop",
+      "price match",
+      "price adjustment",
+      "sale after purchase"
+    ],
+    "sample": "The item went on sale after I bought it.",
+    "answer": "Demo policy allows a one-time price adjustment within 7 calendar days of purchase for the same available item, excluding clearance and special-bundle offers.",
+    "next_step": "Request a review through the order page; eligibility must be verified."
+  },
+  {
+    "id": "HD-33",
+    "category": "Account",
+    "title": "Reset password",
+    "aliases": [
+      "reset password",
+      "forgot password",
+      "forgot login password",
+      "password reset"
+    ],
+    "sample": "I forgot my login password.",
+    "answer": "Select Forgot password on the sign-in page. A reset link is sent to your registered email; it expires after 30 minutes.",
+    "next_step": "Never share a password or reset link here."
+  },
+  {
+    "id": "HD-34",
+    "category": "Account",
+    "title": "Update email address",
+    "aliases": [
+      "change account email",
+      "update email address",
+      "edit account email",
+      "new email account"
+    ],
+    "sample": "How do I change the email on my account?",
+    "answer": "Open Account settings > Email and submit the new address. Verify it using the confirmation message before it becomes active.",
+    "next_step": "If you no longer control the old address, contact verified support."
+  },
+  {
+    "id": "HD-35",
+    "category": "Account",
+    "title": "Account locked",
+    "aliases": [
+      "account locked",
+      "cannot sign in",
+      "login blocked",
+      "too many login attempts"
+    ],
+    "sample": "My login is blocked after several attempts.",
+    "answer": "Repeated failed sign-ins can temporarily lock the account for 15 minutes. Wait and use the password-reset flow if necessary.",
+    "next_step": "If the lock persists, contact secure support instead of retrying repeatedly."
+  },
+  {
+    "id": "HD-36",
+    "category": "Account",
+    "title": "Two-factor authentication",
+    "aliases": [
+      "two factor authentication",
+      "enable 2fa",
+      "security verification code",
+      "authenticator setup"
+    ],
+    "sample": "How can I enable two-factor authentication?",
+    "answer": "Open Account settings > Security and follow the authenticator setup instructions. Store recovery codes privately.",
+    "next_step": "Never provide verification or recovery codes to this public chatbot."
+  },
+  {
+    "id": "HD-37",
+    "category": "Account",
+    "title": "Privacy and data export",
+    "aliases": [
+      "download my data",
+      "personal data export",
+      "privacy request",
+      "data access request"
+    ],
+    "sample": "Can I download the data stored on my account?",
+    "answer": "Open Account settings > Privacy and select Request data export. Identity verification is required before an export is released.",
+    "next_step": "This portfolio demo does not store or retrieve actual customer records."
+  },
+  {
+    "id": "HD-38",
+    "category": "Account",
+    "title": "Delete account",
+    "aliases": [
+      "delete account",
+      "close account",
+      "remove my account",
+      "account deletion"
+    ],
+    "sample": "How do I close my account permanently?",
+    "answer": "Open Account settings > Privacy > Request account deletion. The secure channel confirms identity and explains what data must be retained.",
+    "next_step": "Never submit identification documents in this public demo."
+  },
+  {
+    "id": "HD-39",
+    "category": "Account",
+    "title": "Manage notifications",
+    "aliases": [
+      "unsubscribe emails",
+      "notification settings",
+      "marketing emails",
+      "email preferences"
+    ],
+    "sample": "How can I stop marketing emails?",
+    "answer": "Open Account settings > Notifications to change marketing preferences. Essential order and security messages may still be sent.",
+    "next_step": "You can also use the unsubscribe option in a legitimate marketing email."
+  },
+  {
+    "id": "HD-40",
+    "category": "Account",
+    "title": "Suspicious account activity",
+    "aliases": [
+      "suspicious login",
+      "account hacked",
+      "unauthorised account access",
+      "account compromised"
+    ],
+    "sample": "I noticed a suspicious login to my account.",
+    "answer": "Use the official sign-in page to reset your password, review active sessions and enable two-factor authentication. Contact verified support promptly if you see unknown activity.",
+    "next_step": "Do not share credentials, recovery codes or sensitive identity details in chat."
+  }
+]
